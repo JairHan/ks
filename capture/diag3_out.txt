@@ -1,0 +1,42 @@
+spawned 20363
+resumed
+[msg] diag3 installed
+[msg] captured cronet callback @ 0x7698720ca8
+[msg] hs#1 rv=-1
+[msg] hs#2 rv=-1
+[msg] hs#3 rv=-1
+[msg] hs#4 rv=-1
+[msg] hs#5 rv=-1
+[msg] hs#6 rv=-1
+[msg] hs#7 rv=-1
+[msg] hs#8 rv=-1
+[msg] hs#9 rv=-1
+[msg] hs#10 rv=-1
+[msg] hs#11 rv=-1
+[msg] hs#12 rv=-1
+[msg] hs#13 rv=-1
+[msg] hs#14 rv=-1
+[msg] hs#15 rv=-1
+[msg] hs#16 rv=-1
+[msg] hs#17 rv=-1
+[msg] hs#18 rv=1
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0xffffffffffffffff
+[err] Error: access violation accessing 0x2e8
+[msg] stats hs=74 okcb=36
+[err] Error: access violation accessing 0x2e8
+[err] Error: access violation accessing 0x2e8
+[msg] stats hs=78 okcb=39
+[msg] stats hs=80 okcb=40
+[msg] stats hs=94 okcb=47
+[msg] stats hs=94 okcb=47
+[msg] stats hs=94 okcb=47
+[msg] stats hs=96 okcb=48
+[msg] stats hs=96 okcb=48
+diag window done

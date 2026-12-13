@@ -1,0 +1,20 @@
+spawned 20044
+resumed
+[msg] diag2 installed
+[msg] hs#1 rv=-1
+[msg] hs#2 rv=-1
+[msg] hs#3 rv=-1
+[msg] hs#4 rv=-1
+[msg] hs#5 rv=-1
+[msg] hs#6 rv=-1
+[msg] hs#7 rv=-1
+[msg] hs#8 rv=-1
+[msg] hs#9 rv=-1
+[msg] hs#10 rv=-1
+[msg] hs#11 rv=-1
+[msg] hs#12 rv=-1
+[msg] hs#13 rv=-1
+[msg] hs#14 rv=-1
+[msg] OKCB_CALLED
+[msg] hs#15 rv=1
+window done

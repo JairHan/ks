@@ -1,0 +1,16 @@
+import frida, time
+device = frida.get_device_manager().add_remote_device('127.0.0.1:8888')
+pid = device.spawn(['com.ss.android.ugc.aweme.lite'])
+print('spawned', pid, flush=True)
+session = device.attach(pid)
+def on_message(m, d):
+    t = m.get('type')
+    if t == 'send': print('[msg]', m.get('payload'), flush=True)
+    elif t == 'error': print('[err]', m.get('description'), flush=True)
+script = session.create_script(open('diag2.js').read())
+script.on('message', on_message)
+script.load()
+device.resume(pid)
+print('resumed', flush=True)
+time.sleep(60)
+print('window done', flush=True)

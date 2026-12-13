@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/jair/Desktop/VibeCoding/ks/capture/enum_run.py", line 4, in <module>
+    session = device.attach('com.ss.android.ugc.aweme.lite')
+  File "/opt/anaconda3/envs/Py315/lib/python3.15/site-packages/frida/core.py", line 86, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/anaconda3/envs/Py315/lib/python3.15/site-packages/frida/core.py", line 1071, in attach
+    return Session(self._impl.attach(self._pid_of(target), **kwargs))  # type: ignore
+                                     ~~~~~~~~~~~~^^^^^^^^
+  File "/opt/anaconda3/envs/Py315/lib/python3.15/site-packages/frida/core.py", line 1193, in _pid_of
+    return self.get_process(target).pid
+           ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/opt/anaconda3/envs/Py315/lib/python3.15/site-packages/frida/core.py", line 86, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/anaconda3/envs/Py315/lib/python3.15/site-packages/frida/core.py", line 969, in get_process
+    raise _frida.ProcessNotFoundError(f"unable to find process with name '{process_name}'")
+frida.ProcessNotFoundError: unable to find process with name 'com.ss.android.ugc.aweme.lite'

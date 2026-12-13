@@ -1,0 +1,29 @@
+spawned 19149
+resumed
+[msg] handshake#1 rv=-1 tid=19306
+[msg] handshake#2 rv=-1 tid=19306
+[msg] handshake#3 rv=-1 tid=19306
+[msg] handshake#4 rv=-1 tid=19306
+[msg] handshake#5 rv=-1 tid=19306
+[err] Error: unable to intercept function at 0x76997087c8; please file a bug
+[msg] handshake#6 rv=-1 tid=19306
+[msg] handshake#7 rv=-1 tid=19306
+[msg] handshake#8 rv=-1 tid=19306
+[msg] handshake#9 rv=-1 tid=19306
+[msg] handshake#10 rv=-1 tid=19306
+[msg] handshake#11 rv=-1 tid=19306
+[msg] handshake#12 rv=-1 tid=19306
+[msg] handshake#13 rv=-1 tid=19306
+[msg] handshake#14 rv=-1 tid=19306
+[msg] handshake#15 rv=-1 tid=19306
+[msg] handshake#16 rv=-1 tid=19306
+[msg] handshake#17 rv=-1 tid=19306
+[msg] handshake#18 rv=-1 tid=19306
+[msg] handshake#19 rv=-1 tid=19306
+[msg] handshake#20 rv=-1 tid=19306
+[msg] handshake#21 rv=-1 tid=19306
+[msg] handshake#22 rv=-1 tid=19306
+[msg] handshake#23 rv=-1 tid=19306
+[msg] handshake#24 rv=-1 tid=19306
+[msg] handshake#25 rv=-1 tid=19306
+diag window done
