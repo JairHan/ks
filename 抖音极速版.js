@@ -115,9 +115,9 @@ function loadAccounts() {
   return accounts;
 }
 
-// ============ HTTP ============
-function sendRequest(opts, proxyUrl = null) {
-  const finalOpts = { ...opts, timeout: 15000, gzip: true };
+// ============ HTTP(keep-alive + 重试, Node 对部分节点 TLS 握手可能被重置) ============
+function sendOnce(opts, proxyUrl) {
+  const finalOpts = { ...opts, timeout: 15000, gzip: true, forever: true };
   if (proxyUrl) { try { finalOpts.agent = new SocksProxyAgent(proxyUrl); } catch (e) {} }
   return new Promise((resolve) => {
     request(finalOpts, (err, res, body) => {
@@ -125,6 +125,16 @@ function sendRequest(opts, proxyUrl = null) {
       try { resolve(JSON.parse(body)); } catch (e) { resolve(null); }
     });
   });
+}
+
+async function sendRequest(opts, proxyUrl = null, retries = 4, delayMs = 1500) {
+  let last = null;
+  for (let i = 0; i < retries; i++) {
+    last = await sendOnce(opts, proxyUrl);
+    if (last && last.err_no !== undefined) return last;
+    if (i < retries - 1) await sleep(delayMs);
+  }
+  return last;
 }
 
 // ============ 抖音任务 ============
@@ -284,7 +294,7 @@ class DouyinTask {
       return { reward: 0, limit: true };
     }
     this.stats.read.failed++;
-    const tips = r?.err_tips || "无响应";
+    const tips = r?.err_tips || (r === null ? "网络异常(重试后仍失败)" : "响应异常");
     if (!QUIET || this.stats.read.failed % 5 === 1) console.log(`⚠️ ${this.displayName} 看视频失败: ${tips}${r?.err_no ? `(err_no=${r.err_no})` : ""}`);
     // 登录失效
     if (r && [8, 9, 1105].includes(r.err_no)) {
@@ -384,7 +394,7 @@ function printSummary(results) {
   });
   console.log(`\n🎯 汇总信息`);
   console.log(`我的金币: ${totalFinal}`);
-  console.log(`金币变化: ${totalFinal - totalInit >= 0 ? "+" : ""}${totalFinal - totalInit}`);
+  console.log(`余额变化: ${totalFinal - totalInit >= 0 ? "+" : ""}${totalFinal - totalInit}${totalReward > 0 && totalFinal === totalInit ? "(服务端结算延迟, 以获得奖励为准)" : ""}`);
   if (checkWallet) {
     console.log(`我的现金: ¥${totalFinalCash.toFixed(2)}`);
     console.log(`现金变化: ¥${(totalFinalCash - totalInitCash) >= 0 ? "+" : ""}${(totalFinalCash - totalInitCash).toFixed(2)}`);
