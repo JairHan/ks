@@ -1,0 +1,692 @@
+{
+ "err_no": 0,
+ "err_tips": "成功",
+ "data": {
+  "is_login": true,
+  "is_new_user": true,
+  "enable_scan_invite": false,
+  "income_data": {
+   "amount1": 7854,
+   "amount1_total": 163892,
+   "amount1_type": "gold",
+   "amount2": 0,
+   "amount2_total": 10522,
+   "amount2_type": "rmb",
+   "button_extra_data": null,
+   "exchange_type": 2,
+   "exchange_type_guide": true,
+   "exchange_type_name": "随时兑换",
+   "page_tips_priority": 0,
+   "polaris_activity_data": {
+    "CouponRemaining": 0,
+    "CouponExpiring": 0,
+    "Balances": [],
+    "EntryURL": "",
+    "EntryDesc": "",
+    "Enable": false
+   },
+   "take_cash_entrance": {
+    "text": "去提现",
+    "url": "sslocal://polaris/proxy?scene_key=withdraw&ug_activity_id=common_wallet&wallet_id=aweme_lite_wallet&account_type=CNY",
+    "extra": null
+   }
+  },
+  "property_data": {
+   "property_extended_area": null,
+   "title": "赚钱任务",
+   "ui_style": "",
+   "level_area": null,
+   "level_data": null
+  },
+  "lucky_activity_sdk": [
+   {
+    "activity_id": "xiaochuwoshanchang_game",
+    "params": "",
+    "sdk_list": [],
+    "task_list": [
+     {
+      "task_id": 501729,
+      "key": "xiaochuwoshanchang_game_diversion",
+      "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/platform/6401b6beb49992add83682cf9fff7ce6/1b678be8-ab8c-4ca4-856d-37a087e6b775.png",
+      "name": "天呐！消方块能兑手持风扇！",
+      "desc": "消除我擅长，实用商品天天换！",
+      "action_desc": "开玩！",
+      "action_background_color": "#FE2C55",
+      "task_url": "sslocal://microgame?app_id=ttbb4ccdf12441774702&bdp_log=%7B%22enter_from_merge%22%3A%22%22%2C%22enter_position%22%3A%22%22%2C%22entrance_form%22%3A%22%22%2C%22launch_from%22%3A%22task_tab%22%2C%22location%22%3A%22task_list_single%22%7D&scene=101011&version=v2&version_type=current&bdpsum=e145d3f",
+      "conf_extra": "{\"mini_game_preload\":true}",
+      "location": {
+       "card_key": "normal",
+       "task_id": 501729,
+       "type": "sort",
+       "rank": 0,
+       "sort": 0
+      },
+      "award_info": {
+       "icon_url": "",
+       "text": ""
+      }
+     }
+    ]
+   },
+   {
+    "activity_id": "jbnc_game",
+    "params": "",
+    "sdk_list": [],
+    "task_list": [
+     {
+      "task_id": 501702,
+      "key": "jinbinongc_game_diversion",
+      "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/platform/6401b6beb49992add83682cf9fff7ce6/1b678be8-ab8c-4ca4-856d-37a087e6b775.png",
+      "name": "种菜就能赚钱",
+      "desc": "每天养鸡打地鼠，最高可开启5次金币宝箱",
+      "action_desc": "玩游戏",
+      "action_background_color": "#FE2C55",
+      "task_url": "sslocal://microgame?app_id=tt6cfa1a47f29a55f802&bdp_log=%7B%22enter_from_merge%22%3A%22%22%2C%22enter_position%22%3A%22%22%2C%22entrance_form%22%3A%22%22%2C%22launch_from%22%3A%22task_tab%22%2C%22location%22%3A%22task_list_single%22%7D&scene=101011&version=v2&version_type=current&bdpsum=4ab15d3",
+      "conf_extra": "{\"mini_game_preload\":true}",
+      "location": {
+       "card_key": "normal",
+       "task_id": 501702,
+       "type": "sort",
+       "rank": 0,
+       "sort": 0
+      },
+      "award_info": {
+       "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/136668/static/online/816/gold.33469774f36a71a4d28cf5bbf92ff959.png",
+       "text": "最高4660"
+      }
+     }
+    ]
+   },
+   {
+    "activity_id": "mmlld_game",
+    "params": "",
+    "sdk_list": [],
+    "task_list": [
+     {
+      "task_id": 501712,
+      "key": "maomaoliaolidian_game_diversion",
+      "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/platform/6401b6beb49992add83682cf9fff7ce6/1b678be8-ab8c-4ca4-856d-37a087e6b775.png",
+      "name": "经营餐厅赚金币",
+      "desc": "签到7天必赚1396金币，玩游戏赢积分可兑换实物奖励",
+      "action_desc": "立即玩",
+      "action_background_color": "#FE2C55",
+      "task_url": "sslocal://microgame?app_id=ttac2eda933323b49107&bdp_log=%7B%22enter_from_merge%22%3A%22%22%2C%22enter_position%22%3A%22%22%2C%22entrance_form%22%3A%22%22%2C%22launch_from%22%3A%22task_tab%22%2C%22location%22%3A%22task_list_single%22%7D&scene=101011&version=v2&version_type=current&bdpsum=0eaccc1",
+      "conf_extra": "{\"mini_game_preload\":true}",
+      "location": {
+       "card_key": "normal",
+       "task_id": 501712,
+       "type": "sort",
+       "rank": 0,
+       "sort": 0
+      },
+      "award_info": {
+       "icon_url": "",
+       "text": ""
+      }
+     }
+    ]
+   }
+  ],
+  "can_show_minigame": 1,
+  "new_minigame_style": true,
+  "task_list": [
+   {
+    "app_id": 2329,
+    "task_id": 100177,
+    "key": "enhance_pendant_read_sign_task_page",
+    "icon_url": "",
+    "name": "新人连续看视频7天赚{max_cash_amount}元",
+    "title_second": "",
+    "desc": "已打卡2天 今天可赚{max_amount}金币",
+    "action_desc": "立即领取",
+    "profit_desc": "",
+    "task_url": "",
+    "action_background_color": "",
+    "action_cycle": 1,
+    "action_times": 0,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 0,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 0
+     }
+    ],
+    "status_extra": "{\"can_show_sign_popup\":true,\"extra_reward_auto_claim\":null,\"hit_v2\":null,\"is_manual_reward_big_card\":null,\"log_extra\":{\"after_round_reward_all\":\"198356\",\"before_round_reward_all\":\"0\",\"enhance_pendant_task_id\":\"100168\",\"is_daily_sign\":\"1\",\"is_daily_task_video\":\"0\",\"stage\":\"2\"},\"manual_reward_info\":{\"completed_amount\":null,\"current_day_index\":2,\"current_period_days\":7,\"max_amount\":41233,\"max_cash_amount\":1900,\"next_threshold_need_amount\":3894,\"reward_list\":[{\"amount\":8712,\"day_desc_info\":{\"desc\":\"{desc1}{desc2}{desc3}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"第\"},\"desc2\":{\"style\":\"font-family: Douyin Number;font-weight: 400;font-size: 18rpx;line-height: 18rpx;margin-left:2rpx;margin-right:2rpx;\",\"value\":\"1\"},\"desc3\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"天\"}}},\"day_index\":1,\"desc\":null,\"index\":null,\"node_tips\":\"当天未领取，奖励已过期\",\"node_type\":2,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":6,\"threshold_amount\":8712},{\"amount\":6776,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":0,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":2,\"threshold_amount\":6776},{\"amount\":5081,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":1,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":1,\"threshold_amount\":5081},{\"amount\":4619,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":2,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":1,\"threshold_amount\":4619},{\"amount\":725,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":3,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":4619},{\"amount\":0,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":4,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":4619},{\"amount\":0,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":5,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":5543},{\"amount\":0,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":6,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":5543},{\"amount\":0,\"day_desc_info\":{\"desc\":\"{desc1}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"今天\"}}},\"day_index\":2,\"desc\":\"\",\"index\":7,\"node_tips\":null,\"node_type\":0,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":4433},{\"amount\":null,\"day_desc_info\":{\"desc\":\"{desc1}{desc2}{desc3}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"第\"},\"desc2\":{\"style\":\"font-family: Douyin Number;font-weight: 400;font-size: 18rpx;line-height: 18rpx;margin-left:2rpx;margin-right:2rpx;\",\"value\":\"3\"},\"desc3\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"天\"}}},\"day_index\":3,\"desc\":null,\"index\":null,\"node_tips\":null,\"node_type\":2,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":33387},{\"amount\":null,\"day_desc_info\":{\"desc\":\"{desc1}{desc2}{desc3}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"第\"},\"desc2\":{\"style\":\"font-family: Douyin Number;font-weight: 400;font-size: 18rpx;line-height: 18rpx;margin-left:2rpx;margin-right:2rpx;\",\"value\":\"4\"},\"desc3\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"天\"}}},\"day_index\":4,\"desc\":null,\"index\":null,\"node_tips\":null,\"node_type\":2,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":19639},{\"amount\":null,\"day_desc_info\":{\"desc\":\"{desc1}{desc2}{desc3}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"第\"},\"desc2\":{\"style\":\"font-family: Douyin Number;font-weight: 400;font-size: 18rpx;line-height: 18rpx;margin-left:2rpx;margin-right:2rpx;\",\"value\":\"5\"},\"desc3\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"天\"}}},\"day_index\":5,\"desc\":null,\"index\":null,\"node_tips\":null,\"node_type\":2,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":19639},{\"amount\":null,\"day_desc_info\":{\"desc\":\"{desc1}{desc2}{desc3}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"第\"},\"desc2\":{\"style\":\"font-family: Douyin Number;font-weight: 400;font-size: 18rpx;line-height: 18rpx;margin-left:2rpx;margin-right:2rpx;\",\"value\":\"6\"},\"desc3\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"天\"}}},\"day_index\":6,\"desc\":null,\"index\":null,\"node_tips\":null,\"node_type\":2,\"redpack_style_type\":\"redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":13747},{\"amount\":null,\"day_desc_info\":{\"desc\":\"{desc1}{desc2}{desc3}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"第\"},\"desc2\":{\"style\":\"font-family: Douyin Number;font-weight: 400;font-size: 18rpx;line-height: 18rpx;margin-left:2rpx;margin-right:2rpx;\",\"value\":\"7\"},\"desc3\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"天\"}}},\"day_index\":7,\"desc\":null,\"index\":null,\"node_tips\":null,\"node_type\":2,\"redpack_style_type\":\"gold_redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":17675},{\"amount\":null,\"day_desc_info\":{\"desc\":\"{desc1}{desc2}{desc3}\",\"tpl\":{\"desc1\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"第\"},\"desc2\":{\"style\":\"font-family: Douyin Number;font-weight: 400;font-size: 18rpx;line-height: 18rpx;margin-left:2rpx;margin-right:2rpx;\",\"value\":\"3-7\"},\"desc3\":{\"style\":\"font-weight: 400;font-size: 18rpx;line-height: 18rpx;\",\"value\":\"天\"}}},\"day_index\":null,\"desc\":null,\"index\":null,\"node_tips\":null,\"node_type\":3,\"redpack_style_type\":\"gold_redpack\",\"reward_type\":2,\"status\":0,\"threshold_amount\":145330}],\"rewarded_amount\":null,\"task_page_status\":\"has_completed\"},\"push_subtitle\":\"今日已赚6776金币,还能再赚34457金币\\u003e\\u003e\",\"red_packet_single_node_reward\":false,\"redpack_list_style_type\":\"ceiling1\",\"rest_reward_sum\":null,\"scroll_strategy\":\"scroll_to_un_claimed\",\"task_button_single_node_reward\":false,\"today_normal_read_info\":{\"completed_node_count\":3,\"next_node_reward_amount\":4619,\"today_total_reward_amount\":41233}}",
+    "conf_extra": "{\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "",
+     "text": "",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 111,
+    "key": "excitation_ad",
+    "icon_url": "https://p3-sign.douyinpic.com/obj/eden-cn/laps_ltldh/ljhwZthlaukjlkulzlp/task_page/task_icon/ad.png?lk3s=cbc41fa6&x-expires=1797433200&x-signature=4eNZMHR8MaPINqMqyeUI1ReZW%2Bk%3D&from=3418628006",
+    "name": "看广告赚金币",
+    "title_second": "",
+    "desc": "20分钟看一次广告，最高20000金币",
+    "action_desc": "去观看",
+    "profit_desc": "",
+    "task_url": "",
+    "action_background_color": "",
+    "action_cycle": 1,
+    "action_times": 30,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 0,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 0
+     }
+    ],
+    "status_extra": "{\"completed\":false,\"complete_action_tips\":\"\",\"tips\":\"\",\"score_amount\":789,\"ad_id\":12315,\"req_id\":\"20261213235758C1EE09B3E9EE96F05B4D\",\"tpl\":{},\"need_one_stage_amount\":1,\"preload_ad\":true,\"use_incentive_path\":true,\"task_params\":{\"rit\":28038,\"need_one_stage_amount\":1,\"creator_id\":\"12315\",\"task_key\":\"excitation_ad\",\"ad_task_track_params\":{\"ad_session\":\"{\\\"incentive_req_id\\\":\\\"20261213235758C1EE09B3E9EE96F05B4D\\\"}\",\"ad_task_session_id\":\"session_id_111_1797177478_2688726127086524\",\"group_session\":\"group_session_111_inspire_2688726127086524_12315\",\"task_type\":\"inspire\"}},\"log_extra\":{\"ad_session\":\"{\\\"incentive_req_id\\\":\\\"20261213235758C1EE09B3E9EE96F05B4D\\\"}\",\"ad_task_session_id\":\"session_id_111_1797177478_2688726127086524\",\"group_session\":\"group_session_111_inspire_2688726127086524_12315\",\"task_type\":\"inspire\"}}",
+    "conf_extra": "{\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "https://p3-sign.douyinpic.com/obj/eden-cn/upqlkphk/task_page/task_coin.png?lk3s=cbc41fa6&x-expires=1797433200&x-signature=8MY6zbppvxYUns2iRLFuIvFd2dM%3D&from=3418628006",
+     "text": "最高20000",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 150058,
+    "key": "draw_gold",
+    "icon_url": "https://p3-sign.douyinpic.com/obj/eden-cn/vkvymeh7phbozbps/Group%202037234825.png?lk3s=cbc41fa6&x-expires=1797433200&x-signature=2%2F4hmTtmDzTml55CLoRMjMz%2B8t8%3D&from=3418628006",
+    "name": "连续刷指定视频赚金币",
+    "title_second": "",
+    "desc": "双重奖励机制，看越多赚越多",
+    "action_desc": "去观看",
+    "profit_desc": "",
+    "task_url": "",
+    "action_background_color": "",
+    "action_cycle": 1,
+    "action_times": 30,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 0,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 0
+     }
+    ],
+    "status_extra": "{\"completed\":false,\"complete_action_tips\":\"\",\"tips\":\"\",\"score_amount\":36,\"ad_id\":12343003,\"req_id\":\"20261213235758C1EE09B3E9EE96F05B4D\",\"tpl\":{},\"draw_data\":{\"reward_type\":4,\"ad_count\":0,\"reward_amount\":0,\"reward_amount_list\":null,\"enter_from\":\"inspire_draw\",\"need_reward\":true,\"ad_from\":\"ad_award_draw\",\"creator_id\":\"12343003\"},\"need_one_stage_amount\":0,\"preload_ad\":true,\"use_incentive_path\":true,\"task_params\":{\"rit\":28051,\"creator_id\":\"12343003\",\"task_key\":\"draw_gold\",\"ad_count\":4,\"ad_task_track_params\":{\"ad_session\":\"{\\\"inspire_draw_coin_num\\\":36,\\\"inspire_draw_req_id\\\":\\\"202612132327301E66EF6A4EC3DA241A1C\\\",\\\"inspire_draw_pacing_name\\\":\\\"\\\",\\\"creator_id\\\":12343003,\\\"rit\\\":28051}\",\"ad_task_session_id\":\"session_id_150058_1797177479_2688726127086524\",\"group_session\":\"group_session_150058_inspire_2688726127086524_12343003\",\"task_type\":\"inspire\"}},\"log_extra\":{\"ad_session\":\"{\\\"inspire_draw_coin_num\\\":36,\\\"inspire_draw_req_id\\\":\\\"202612132327301E66EF6A4EC3DA241A1C\\\",\\\"inspire_draw_pacing_name\\\":\\\"\\\",\\\"creator_id\\\":12343003,\\\"rit\\\":28051}\",\"ad_task_session_id\":\"session_id_150058_1797177479_2688726127086524\",\"group_session\":\"group_session_150058_inspire_2688726127086524_12343003\",\"task_type\":\"inspire\"}}",
+    "conf_extra": "{\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/387611/static/online/412/gold_douyin_lite_ios%402x.9a0a7ece74c067129c7b0d3a68ca4774.png",
+     "text": "最高20000",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 501729,
+    "key": "xiaochuwoshanchang_game_diversion",
+    "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/platform/6401b6beb49992add83682cf9fff7ce6/1b678be8-ab8c-4ca4-856d-37a087e6b775.png",
+    "name": "天呐！消方块能兑手持风扇！",
+    "title_second": "",
+    "desc": "消除我擅长，实用商品天天换！",
+    "action_desc": "开玩！",
+    "profit_desc": "",
+    "task_url": "sslocal://microgame?app_id=ttbb4ccdf12441774702&bdp_log=%7B%22enter_from_merge%22%3A%22%22%2C%22enter_position%22%3A%22%22%2C%22entrance_form%22%3A%22%22%2C%22launch_from%22%3A%22task_tab%22%2C%22location%22%3A%22task_list_single%22%7D&scene=101011&version=v2&version_type=current&bdpsum=e145d3f",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 0,
+    "action_times": 0,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 0,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [],
+    "status_extra": "{\"mini_game_preload\":true}",
+    "conf_extra": "{\"mini_game_preload\":true,\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "",
+     "text": "",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 501702,
+    "key": "jinbinongc_game_diversion",
+    "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/platform/6401b6beb49992add83682cf9fff7ce6/1b678be8-ab8c-4ca4-856d-37a087e6b775.png",
+    "name": "种菜就能赚钱",
+    "title_second": "",
+    "desc": "每天养鸡打地鼠，最高可开启5次金币宝箱",
+    "action_desc": "玩游戏",
+    "profit_desc": "",
+    "task_url": "sslocal://microgame?app_id=tt6cfa1a47f29a55f802&bdp_log=%7B%22enter_from_merge%22%3A%22%22%2C%22enter_position%22%3A%22%22%2C%22entrance_form%22%3A%22%22%2C%22launch_from%22%3A%22task_tab%22%2C%22location%22%3A%22task_list_single%22%7D&scene=101011&version=v2&version_type=current&bdpsum=4ab15d3",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 0,
+    "action_times": 0,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 0,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [],
+    "status_extra": "{\"mini_game_preload\":true}",
+    "conf_extra": "{\"mini_game_preload\":true,\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "",
+     "text": "最高4660",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 501712,
+    "key": "maomaoliaolidian_game_diversion",
+    "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/platform/6401b6beb49992add83682cf9fff7ce6/1b678be8-ab8c-4ca4-856d-37a087e6b775.png",
+    "name": "经营餐厅赚金币",
+    "title_second": "",
+    "desc": "签到7天必赚1396金币，玩游戏赢积分可兑换实物奖励",
+    "action_desc": "立即玩",
+    "profit_desc": "",
+    "task_url": "sslocal://microgame?app_id=ttac2eda933323b49107&bdp_log=%7B%22enter_from_merge%22%3A%22%22%2C%22enter_position%22%3A%22%22%2C%22entrance_form%22%3A%22%22%2C%22launch_from%22%3A%22task_tab%22%2C%22location%22%3A%22task_list_single%22%7D&scene=101011&version=v2&version_type=current&bdpsum=0eaccc1",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 0,
+    "action_times": 0,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 0,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [],
+    "status_extra": "{\"mini_game_preload\":true}",
+    "conf_extra": "{\"mini_game_preload\":true,\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "",
+     "text": "",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 1334,
+    "key": "shopping_gold",
+    "icon_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/laps_ltldh/ljhwZthlaukjlkulzlp/task_page/task_icon/shopping.png",
+    "name": "逛街赚钱",
+    "title_second": "",
+    "desc": "浏览低价商品90秒即得793金币，每日可完成0/15次",
+    "action_desc": "去逛街",
+    "profit_desc": "逛街赚钱",
+    "task_url": "aweme://lynxview/?should_full_screen=1&prefix=innovative/marketing_pages/douyin_lite&surl=https%3A%2F%2Flf-dy-sourcecdn-tos.bytegecko.com%2Fobj%2Fbyte-gurd-source%2Finnovative%2Fmarketing_pages%2Fdouyin_lite%2Fmarketing-pages%2Fpages%2FShoppingAggregationNew%2Ftemplate.js&enable_canvas=1&loader_name=forest&enable_code_cache=1&enable_prefetch=1&enable_vsync_aligned_message_loop=1&ad_session=eyJzaG9wcGluZ19nb2xkX2NvaW5fbnVtIjo3OTMsInNob3BwaW5nX2dvbGRfcmVxX2lkIjoiMjAyNjEyMTMyMzI3MzAxRTY2RUY2QTRFQzNEQTI0MUExQyIsInNob3BwaW5nX2dvbGRfcGFjaW5nX25hbWUiOiIiLCJjcmVhdG9yX2lkIjowLCJyaXQiOjI4MDg4LCJidXR0b25fY3RyIjowLCJwbmV4dCI6MCwibHR2IjowLCJkZWx0YV9lY3BtIjowLCJwZWNwbSI6MH0=",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 1,
+    "action_times": 15,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 8,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 793
+     }
+    ],
+    "status_extra": "{\"tpl\":{\"countdown\":{\"value\":0,\"color\":\"\",\"interval\":0,\"font_weight\":\"\",\"format_tpl\":\"\",\"end_task_hide\":0,\"refresh_disable\":false,\"refresh_data\":null}},\"tag_amount\":0,\"remaining_amount\":0,\"has_completed\":false,\"completed\":false,\"completed_times\":0,\"reward_amount\":793,\"amount_for_guide\":793,\"experience\":0,\"icon_url\":\"\",\"jump_schema\":\"aweme://lynxview/?should_full_screen=1\\u0026use_bdx=1\\u0026prefix=incentive/react_lynx/aggregation\\u0026surl=https%3A%2F%2Flf-dy-sourcecdn-tos.bytegecko.com%2Fobj%2Fbyte-gurd-source%2Fincentive%2Freact_lynx%2Faggregation%2Faggregation-reactlynx%2Fpages%2FshoppingAggregation%2Ftemplate.js\",\"log_extra\":{\"ad_session\":\"{\\\"shopping_gold_coin_num\\\":793,\\\"shopping_gold_req_id\\\":\\\"202612132327301E66EF6A4EC3DA241A1C\\\",\\\"shopping_gold_pacing_name\\\":\\\"\\\",\\\"creator_id\\\":0,\\\"rit\\\":28088,\\\"button_ctr\\\":0,\\\"pnext\\\":0,\\\"ltv\\\":0,\\\"delta_ecpm\\\":0,\\\"pecpm\\\":0}\",\"ad_task_session_id\":\"session_id_1334_1797177478_2688726127086524\",\"group_session\":\"group_session_1334_inspire_2688726127086524_0\"},\"feed_ug_task_card\":{\"item_id\":\"1334\",\"item_type\":7,\"item_key\":\"UgTask\",\"pack_data\":{\"ug_task\":{\"task_id\":\"1334\",\"title_info\":{\"desc\":\"{text}\",\"tpl\":{\"text\":{\"value\":\"逛街赚钱\",\"style\":\"font-family: MF YuanHei;font-weight: 400;font-size: 32rpx;line-height: 32rpx;transform: skewX(-4deg);color: #161823;margin-top: 46rpx;\",\"extra\":\"{\\\"bigFontScaleMap\\\":{\\\"regular\\\":1,\\\"larger\\\":1.15,\\\"maximum\\\":1.15}}\"}}},\"icon_list\":[{\"image\":\"https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/954026/static/online/762/task_card_gold.612529fab228b3cf171e95572f5e58e5.png\",\"desc_info\":{\"desc\":\"{text}\",\"tpl\":{\"text\":{\"value\":\"既能逛又能赚\",\"style\":\"font-weight: 400;font-size: 24rpx;line-height: 28rpx;color: #161823;margin-top:16rpx;\",\"extra\":\"{\\\"bigFontScaleMap\\\":{\\\"regular\\\":1,\\\"larger\\\":1.15,\\\"maximum\\\":1.15}}\"}}}}],\"button\":{\"text\":\"去逛街\",\"showBenefit\":false},\"extra\":\"{\\\"customWrapperStyle\\\":\\\"background: linear-gradient(191.54deg, #FFE0CE 5.38%, rgba(255, 235, 235, 0.2) 55.66%),linear-gradient(121.94deg, rgba(251, 228, 225, 0.48) 0%, rgba(251, 225, 250, 0) 57.49%),linear-gradient(192.73deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 100%),linear-gradient(0deg, #FFFFFF, #FFFFFF);\\\"}\"}}}}",
+    "conf_extra": "{\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/387611/static/online/412/gold_douyin_lite_ios%402x.9a0a7ece74c067129c7b0d3a68ca4774.png",
+     "text": "793",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 1313,
+    "key": "douyin_lite_read_novel",
+    "icon_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/laps_ltldh/ljhwZthlaukjlkulzlp/task_page/task_icon/book.png",
+    "name": "睡前看小说赚金币",
+    "title_second": "",
+    "desc": "睡前精彩小说，看越多赚越多",
+    "action_desc": "看小说",
+    "profit_desc": "看小说赚金币",
+    "task_url": "sslocal://microapp?app_id=ttdd1caba1422dadad01&bdp_log=%7B%22enter_from_merge%22%3A%22%22%2C%22enter_position%22%3A%22%22%2C%22entrance_form%22%3A%22%22%2C%22launch_from%22%3A%22task_tab%22%2C%22location%22%3A%22task_list%22%7D&scene=101011&start_page=pages%2Fbookstore%2Findex%3Fparent_enterfrom%3Dtask_page_list_novel%26scene_id%3D101011&version=v2&version_type=current&bdpsum=b1537df",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 1,
+    "action_times": 10,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 21,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 50
+     }
+    ],
+    "status_extra": "",
+    "conf_extra": "{\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/387611/static/online/412/gold_douyin_lite_ios%402x.9a0a7ece74c067129c7b0d3a68ca4774.png",
+     "text": "最高2500",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 1095,
+    "key": "meal",
+    "icon_url": "https://p3-sign.douyinpic.com/obj/eden-cn/laps_ltldh/ljhwZthlaukjlkulzlp/task_page/task_icon/eat.png?lk3s=cbc41fa6&x-expires=1797429600&x-signature=539HXDpDiBmasPWMvG3GWBx5or0%3D&from=3418628006",
+    "name": "吃饭打卡赚金币",
+    "title_second": "",
+    "desc": "打卡领吃饭补贴，浏览精选美食团购",
+    "action_desc": "去领取",
+    "profit_desc": "吃饭补贴",
+    "task_url": "aweme://lynxview/?url=https%3A%2F%2Flf-dy-sourcecdn-tos.bytegecko.com%2Fobj%2Fbyte-gurd-source%2Finnovative%2Fmarketing_pages%2Fdouyin_lite%2Fmarketing-pages%2Fpages%2FMealAggregation%2Ftemplate.js&hide_nav_bar=1&should_full_screen=1&bid=life_service",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 1,
+    "action_times": 6,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 25,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 3888
+     }
+    ],
+    "status_extra": "{\"tpl\":{\"countdown\":{\"value\":0,\"interval\":0,\"format_tpl\":\"\",\"refresh_disable\":false,\"refresh_data\":null}},\"current_meal_desc\":\"夜宵\",\"current_meal_can_accomplish\":true}",
+    "conf_extra": "{\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/387611/static/online/412/gold_douyin_lite_ios%402x.9a0a7ece74c067129c7b0d3a68ca4774.png",
+     "text": "最高3888",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 1336,
+    "key": "live_daily_treasure",
+    "icon_url": "https://p3-sign.douyinpic.com/obj/eden-cn/laps_ltldh/ljhwZthlaukjlkulzlp/task_page/task_icon/live_gift.png?lk3s=cbc41fa6&x-expires=1797433200&x-signature=GUb9V3j2WDl7yL1YlLCcLS%2BMxJo%3D&from=3418628006",
+    "name": "看直播开宝箱",
+    "title_second": "",
+    "desc": "开宝箱最高可得1075金币，已完成0/10",
+    "action_desc": "去看看",
+    "profit_desc": "直播宝箱",
+    "task_url": "sslocal://webcast_room_draw?hide_back_button=0&enter_from_merge=task_tab_chest&enter_method=task_tab_guide",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 1,
+    "action_times": 10,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 376,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 200
+     }
+    ],
+    "status_extra": "{\"FirstTreasureFrisbeeInfo\":null,\"DailyTreasureFrisbeeInfo\":{\"IsShow\":true,\"Title\":\"看直播开宝箱\",\"Desc\":\"开宝箱最高可得1075金币，已完成0/10\",\"Tag\":\"+1075金币\",\"IsCompleted\":false,\"ActionTimes\":10,\"MaxNum\":1075,\"CountDown\":180,\"DailyBoxInfo\":[{\"BoxType\":0,\"AmountNum\":16,\"Second\":180,\"BizID\":2},{\"BoxType\":2,\"AmountNum\":13,\"Second\":180,\"BizID\":2},{\"BoxType\":0,\"AmountNum\":11,\"Second\":180,\"BizID\":2},{\"BoxType\":2,\"AmountNum\":14,\"Second\":180,\"BizID\":2},{\"BoxType\":2,\"AmountNum\":15,\"Second\":180,\"BizID\":2},{\"BoxType\":0,\"AmountNum\":12,\"Second\":180,\"BizID\":2},{\"BoxType\":2,\"AmountNum\":5,\"Second\":180,\"BizID\":2},{\"BoxType\":0,\"AmountNum\":4,\"Second\":180,\"BizID\":2},{\"BoxType\":2,\"AmountNum\":4,\"Second\":180,\"BizID\":2},{\"BoxType\":1,\"AmountNum\":28,\"Second\":180,\"BizID\":2}]},\"DailyTreasureRewardTimes\":0,\"RecommendAnchor\":null}",
+    "conf_extra": "{\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/387611/static/online/412/gold_douyin_lite_ios%402x.9a0a7ece74c067129c7b0d3a68ca4774.png",
+     "text": "1075",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   },
+   {
+    "app_id": 2329,
+    "task_id": 1316,
+    "key": "live_gift_daily",
+    "icon_url": "https://p3-sign.douyinpic.com/obj/eden-cn/laps_ltldh/ljhwZthlaukjlkulzlp/task_page/task_icon/live_gift.png?lk3s=cbc41fa6&x-expires=1797433200&x-signature=GUb9V3j2WDl7yL1YlLCcLS%2BMxJo%3D&from=3418628006",
+    "name": "周末送加倍赚(0/5)",
+    "title_second": "",
+    "desc": "首次送+150金币",
+    "action_desc": "看直播",
+    "profit_desc": "每日送礼",
+    "task_url": "sslocal://webcast_room_draw?hide_back_button=0&enter_from_merge=task_main_page&enter_method=gift_task_v2",
+    "action_background_color": "#FE2C55",
+    "action_cycle": 1,
+    "action_times": 5,
+    "interval": 0,
+    "is_hot": false,
+    "sort": 376,
+    "completed": false,
+    "done_percent": 0,
+    "continue_comp_cnt": 0,
+    "reward": [
+     {
+      "type": "gold",
+      "amount": 100
+     }
+    ],
+    "status_extra": "{\"GiftDailyConfig\":{\"IsShow\":true,\"IsFinish\":false,\"AmountNum\":150,\"AmountType\":0,\"WatchDuration\":0,\"Desc\":\"首次送+150金币\",\"DescUnfinished\":\"\",\"DescFinished\":\"\",\"Tag\":\"最高432金币\",\"IsAuto\":false,\"Title\":\"周末送加倍赚(0/5)\",\"ActionTimes\":5,\"IsWeekendAct\":false,\"IsCenterGiftTask\":false,\"GiftPanelShow\":true,\"DayMaxAmountNum\":432,\"FeedGiftTaskShow\":false,\"FeedFirstGiftShowDays\":0},\"HasWeekendActivity\":false,\"LiveGiftDailyTaskConfig\":{\"available\":true,\"active\":true,\"current_completion\":0,\"max_completion\":5},\"LiveTaskStats\":null}",
+    "conf_extra": "{\"ActionTimes\":5,\"AmountNum\":150,\"AmountType\":0,\"DayMaxAmountNum\":432,\"Desc\":\"首次送+150金币\",\"DescFinished\":\"\",\"DescUnfinished\":\"\",\"FeedFirstGiftShowDays\":0,\"FeedGiftTaskShow\":false,\"GiftPanelShow\":true,\"IsAuto\":false,\"IsCenterGiftTask\":false,\"IsFinish\":false,\"IsShow\":true,\"IsWeekendAct\":false,\"Tag\":\"最高432金币\",\"Title\":\"周末送加倍赚(0/5)\",\"WatchDuration\":0,\"new_tag_style\":1}\n",
+    "award_info": {
+     "bg_color": "",
+     "icon_url": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/387611/static/online/412/gold_douyin_lite_ios%402x.9a0a7ece74c067129c7b0d3a68ca4774.png",
+     "text": "最高432",
+     "text_color": "#F58900",
+     "icon_position": "",
+     "action_type": "",
+     "action_url": ""
+    },
+    "group": ""
+   }
+  ],
+  "activity": "",
+  "retain_popup": null,
+  "folded_desc": "更多任务",
+  "treasure_box": {
+   "style": 0,
+   "box_text": "",
+   "button_text": "",
+   "treasure_stats": {
+    "cur_time": 0,
+    "next_time": 0,
+    "last_accomplish_time": 0,
+    "completed_times": 0,
+    "bubble_text": "",
+    "gold_amount": "",
+    "gold_icon_url": "",
+    "experience_icon_url": "",
+    "finish_action": 0
+   },
+   "treasure_box_offline": true,
+   "is_cat_treasure": false,
+   "shake": null,
+   "treasure_bubble_info": null,
+   "hit_multi_reward": false,
+   "treasure_is_popup_by_feed": false,
+   "received_show": false,
+   "carousel_box_text": null,
+   "gold_amount": 0,
+   "auto_open": false,
+   "is_cash": false,
+   "show_cash_animation": false,
+   "guide_text": "",
+   "guide_text_tpl": null,
+   "new_title": "",
+   "new_title_tpl": null,
+   "enable_drag": false,
+   "treasure_box_pendant_hide": false,
+   "open_popup_info": null,
+   "treasure_type": 0
+  },
+  "treasure_stats": {
+   "cur_time": 1797177478,
+   "next_time": 0
+  },
+  "treasure_req_optimization": false,
+  "treasure_box_reentrant": true,
+  "gold_shop_entrance": {
+   "title": "",
+   "title_second": "",
+   "desc": "",
+   "icon_url": "",
+   "task_url": ""
+  },
+  "in_sp_time": false,
+  "is_special_region": false,
+  "ios_activity_info": {},
+  "can_auto_input": "false",
+  "exchange_rate": 10000,
+  "gold_rate": 1,
+  "cash_tips": 0,
+  "global_message": null,
+  "extra_tab": null,
+  "fe_ab_params": {
+   "advance_close_diversion": true,
+   "deliver_add_modal_manage": true,
+   "disable_engine_preload": true,
+   "enable_new_task_item": true,
+   "enable_scroll_throttle": true,
+   "flow": true,
+   "manager_page_login_page_style": "half",
+   "new_task_page": true,
+   "new_vibrate": true,
+   "old_modal_use_new_style": true,
+   "pad_adapter": true,
+   "popup_after_diversion_delay": 2500,
+   "precise_occurrence_condition": true,
+   "property_loading": true,
+   "property_number_roll": true,
+   "property_sound": true,
+   "property_tips": true,
+   "remove_ad_modal": 1,
+   "should_preload_excitation_ad_task": false,
+   "show_more_vibrate_button": true,
+   "small_card_new_style": true,
+   "task_merge_common": true,
+   "task_page_use_pivot2": true,
+   "theme": "theme-divider-with-icon",
+   "treasure_box_default_hide": false,
+   "treasure_box_enable_drag_for_fe": true,
+   "treasure_box_plus": "1",
+   "treasure_box_received_show": true,
+   "treasure_box_sliding_hide": false,
+   "ug_back_event": true,
+   "ug_incentive_popup_feedback_group": "v1",
+   "ug_incentive_popup_feedback_stats": {
+    "v1MaxToday_High": 3,
+    "v1MaxToday_Low": 1,
+    "v1MaxToday_Med": 2
+   },
+   "unlogin_income_area_show_money": true,
+   "upgrade_dg": true,
+   "useMojitoModalManage": true,
+   "use_lynx_profit_page": true,
+   "use_lynx_withdraw_page": true,
+   "use_pad_ratio": true,
+   "vibrate_count": 13,
+   "vibrate_time": 70,
+   "vibrate_type": "heavy"
+  },
+  "exiting_task_list": [],
+  "wallet_tag": {
+   "coupon_tag": {
+    "show": false
+   }
+  },
+  "remove_profit_influence_text": false,
+  "diversion_delay_time": -1,
+  "client_local_cache": "",
+  "more_page": {
+   "items": [
+    {
+     "key": "",
+     "icon": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/861811/static/online/467/ic_s_s_gearsimplify.d80d090673d86779683503d15065a6b0.png",
+     "desc": "任务设置",
+     "schema": "sslocal://polaris/proxy?scene_key=settings_page&ug_activity_id=dyi_task_settings&enter_from=task_page"
+    },
+    {
+     "key": "",
+     "icon": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/861811/static/online/467/ic_s_s_gearsimplify%20(1).fecc3fed707307ec1589f7e5a72b73e1.png",
+     "desc": "活动钱包",
+     "schema": "sslocal://polaris/proxy?scene_key=activity_wallet_summary&enter_from=task_page"
+    },
+    {
+     "key": "faq",
+     "icon": "https://lf-dy-sourcecdn-tos.bytegecko.com/obj/ugflow-resource/506912/static/online/1002/faq_icon.1b5b57bdca4d04a78865ad14f0b8ad30.png",
+     "desc": "常见问答",
+     "schema": "sslocal://polaris/proxy?scene_key=main&ug_activity_id=dyi_incentive_faq&enter_from=task_page"
+    }
+   ]
+  },
+  "income_notice": {
+   "enable_sound": true,
+   "enable_shake": true
+  }
+ }
+}
