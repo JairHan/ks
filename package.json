@@ -1,4 +1,8 @@
 {
+  "name": "ks-douyin-kuaishou-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "抖音/快手极速版 刷金币自动化脚本集（mitmproxy + Frida 真机抓包逆向）",
   "dependencies": {
     "request": "^2.88.2",
     "requests": "^0.3.0",

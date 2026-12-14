@@ -11,6 +11,22 @@ node_modules/
 npm-debug.log*
 logs/
 
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 抓包输出数据与含真实 Cookie 的证据(勿提交, 仅本地保留)
+# 截图证据体积过大(~63MB), 仅本地保留
+capture/*.png
+*.jsonl
+capture/cookies.*
+capture/dy_cookie.txt
+capture/dyck1.txt
+capture/popup_copied_account.txt
+capture/*_headers.json
+capture/flows.dump
+capture/run_dy_test.sh
+
 # 系统文件
 .DS_Store
 Thumbs.db
